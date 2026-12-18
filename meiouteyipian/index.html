@@ -1,0 +1,849 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美欧特一片_美欧特一片精华养护体验_美欧特一片日常护理方案</title>
+<meta name="description" content="美欧特一片专注单片式高效养护，提供温和配方、便携设计与细致使用指南，适合日常护理与差旅随身场景，轻松开启稳定养护体验。">
+<meta name="keywords" content="美欧特一片,美欧特一片精华,美欧特一片护理,美欧特一片使用指南,美欧特一片品牌">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.meiouet-yipian.example/">
+<meta property="og:title" content="美欧特一片_美欧特一片精华养护体验_美欧特一片日常护理方案">
+<meta property="og:description" content="美欧特一片专注单片式高效养护，温和配方与便携设计兼顾，覆盖日常护理与差旅随身场景。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f6a;
+  --brand-2:#2f8f86;
+  --brand-3:#e3f1ef;
+  --ink:#1b2a2a;
+  --ink-2:#42595a;
+  --line:#d6e3e1;
+  --bg:#f5faf9;
+  --card:#ffffff;
+  --accent:#c9772f;
+  --radius:16px;
+  --shadow:0 12px 30px rgba(20,70,66,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.9rem,4.2vw,3rem);letter-spacing:.5px}
+h2{font-size:clamp(1.5rem,3vw,2.1rem)}
+h3{font-size:1.15rem}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(245,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-size:1.35rem;font-weight:800;color:var(--brand);letter-spacing:1px;display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block}
+.nav{display:flex;align-items:center;gap:.25rem}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-3);color:var(--brand)}
+.nav a:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.nav-cta{background:var(--brand);color:#fff !important;padding:.5rem 1rem}
+.nav-cta:hover{background:var(--brand-2)}
+.menu-btn{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:42px;height:42px;cursor:pointer;color:var(--brand);font-size:1.2rem;
+}
+.menu-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+
+/* buttons */
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--brand);color:#fff;border:1px solid var(--brand);
+  padding:.7rem 1.35rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  cursor:pointer;transition:transform .18s,background .18s,box-shadow .18s;
+  background-image:none;
+}
+.btn:hover{background:var(--brand-2);transform:translateY(-2px);box-shadow:var(--shadow);color:#fff}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.btn-ghost{background:transparent;color:var(--brand);border:1px solid var(--brand)}
+.btn-ghost:hover{background:var(--brand-3);color:var(--brand)}
+.btn-sm{padding:.45rem .9rem;font-size:.85rem}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 85% -10%, rgba(47,143,134,.22), transparent 60%),
+    radial-gradient(600px 300px at 0% 110%, rgba(201,119,47,.14), transparent 60%),
+    linear-gradient(180deg,#ffffff 0%, var(--bg) 100%);
+  padding:clamp(2.2rem,5vw,4.2rem) 0 clamp(2rem,4vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.2rem);align-items:center}
+.hero .eyebrow{
+  display:inline-block;background:var(--brand-3);color:var(--brand);
+  padding:.32rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.4px;margin-bottom:1rem;
+}
+.hero p.lead{font-size:1.05rem;color:var(--ink-2);max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.hero-figure{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff;background:#fff}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem;border-top:1px solid var(--line);padding-top:1.2rem}
+.hero-stats div b{display:block;font-size:1.45rem;color:var(--brand)}
+.hero-stats div span{font-size:.85rem;color:var(--ink-2)}
+
+/* section base */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:70ch;margin-bottom:2rem}
+.section-head .tag{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:1px}
+.section-head p{color:var(--ink-2)}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bfdcd8}
+.card h3{margin-bottom:.4rem;color:var(--brand)}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:0}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;background:var(--brand-3);color:var(--brand);
+  display:grid;place-items:center;font-size:1.2rem;margin-bottom:.9rem;font-weight:700;
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.filter-bar input{
+  flex:1 1 220px;max-width:340px;padding:.6rem .9rem;border:1px solid var(--line);
+  border-radius:999px;font-size:.92rem;background:#fff;color:var(--ink);
+}
+.filter-bar input:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:transparent}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem .95rem;font-size:.85rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.hidden{display:none !important}
+.empty-hint{padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-2);text-align:center;background:#fff}
+
+/* product card */
+.p-card{position:relative}
+.p-card .p-img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:12px;margin-bottom:1rem}
+.p-card .tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.6rem}
+.p-card .tags span{font-size:.72rem;background:var(--brand-3);color:var(--brand);padding:.15rem .55rem;border-radius:6px}
+.p-meta{display:flex;justify-content:space-between;align-items:center;margin-top:.9rem;gap:.6rem;flex-wrap:wrap}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.38rem .8rem;font-size:.82rem;cursor:pointer;transition:all .18s;display:inline-flex;gap:.35rem;align-items:center;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.like-btn[aria-pressed="true"]{background:#fdeee2;border-color:var(--accent);color:var(--accent)}
+.fav-btn[aria-pressed="true"]{background:var(--brand-3);border-color:var(--brand);color:var(--brand)}
+.like-btn:focus-visible,.fav-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+
+/* timeline / steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.2rem;width:34px;height:34px;border-radius:10px;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.92rem;
+}
+.step h3{margin-top:.8rem;font-size:1.05rem}
+.step p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* media / quote block */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.split figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.checklist{list-style:none;padding:0;margin:1rem 0 0}
+.checklist li{position:relative;padding-left:1.9rem;margin-bottom:.7rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.3rem;height:1.3rem;border-radius:50%;
+  background:var(--brand-3);color:var(--brand);display:grid;place-items:center;font-size:.78rem;font-weight:700;line-height:1;
+}
+
+/* FAQ */
+.faq{display:grid;gap:.9rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 1.2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:#bfdcd8;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;padding:1rem 0;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-size:1.25rem;font-weight:400;transition:transform .2s}
+.faq details[open] summary::after{content:"−"}
+.faq summary:focus-visible{outline:2px solid var(--brand-2);outline-offset:3px;border-radius:8px}
+.faq .ans{padding:0 0 1.1rem;color:var(--ink-2);font-size:.95rem;border-top:1px solid var(--line);padding-top:.9rem}
+
+/* news */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:180px 1fr;gap:1.1rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;transition:box-shadow .2s,transform .2s;
+}
+.news-item:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.news-item img{height:100%;object-fit:cover;aspect-ratio:16/10}
+.news-item .n-body{padding:1rem 1.2rem 1.1rem 0}
+.news-item time{font-size:.78rem;color:var(--accent);font-weight:700}
+.news-item h3{font-size:1.05rem;margin:.3rem 0 .4rem}
+.news-item p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* comment */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.comment-toggle{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.comment-list{margin:1rem 0 0;padding:0;list-style:none;display:grid;gap:.8rem}
+.comment-list li{border-top:1px solid var(--line);padding-top:.8rem;font-size:.92rem;color:var(--ink-2)}
+.comment-list li b{color:var(--ink);display:block;font-size:.88rem}
+.comment-list li span{font-size:.75rem;color:#7b9291}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:100;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;box-shadow:var(--shadow);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+.to-top:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* footer */
+.site-footer{background:#123634;color:#c7dedb;padding:3rem 0 1.6rem;margin-top:1rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+.site-footer a{color:#c7dedb}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#9fc0bc}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  .menu-btn{display:block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 1rem 1rem;gap:.15rem;
+    display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem;border-radius:10px}
+  .nav-cta{text-align:center}
+  .hero-grid{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr}
+  .news-item img{aspect-ratio:16/7}
+  .news-item .n-body{padding:.4rem 1.2rem 1.2rem}
+}
+@media (max-width:560px){
+  .grid-4,.steps{grid-template-columns:1fr}
+  .hero-stats{gap:1rem}
+  .hero-stats div{flex:1 1 40%}
+  .footer-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Brand",
+      "name":"美欧特一片",
+      "url":"https://www.meiouet-yipian.example/",
+      "description":"美欧特一片是专注单片式高效养护的品牌，主打便携、温和与稳定的日常护理体验。",
+      "slogan":"一片到位，日常更从容",
+      "foundingDate":"2019-05-16"
+    },
+    {
+      "@type":"WebSite",
+      "name":"美欧特一片官方网站",
+      "url":"https://www.meiouet-yipian.example/",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.meiouet-yipian.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"美欧特一片适合哪些人群使用？","acceptedAnswer":{"@type":"Answer","text":"适合希望简化日常护理步骤、经常出差旅行、对香味与刺激较敏感的人群，以及初次尝试单片式养护方案的用户。"}},
+        {"@type":"Question","name":"美欧特一片一片能用多久？","acceptedAnswer":{"@type":"Answer","text":"根据使用场景不同，单片可覆盖一次完整的护理流程，高频使用人群可每日一片，护理节奏较慢时可按需调整频率。"}},
+        {"@type":"Question","name":"美欧特一片的储存有什么要求？","acceptedAnswer":{"@type":"Answer","text":"建议置于阴凉干燥处，避免阳光直射与高温环境，开封后请尽快使用，以保持配方的稳定性与使用体验。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="美欧特一片 首页"><span class="dot" aria-hidden="true"></span>美欧特一片</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about">品牌理念</a>
+      <a href="#series">产品系列</a>
+      <a href="#usage">使用指南</a>
+      <a href="#guide">养护解析</a>
+      <a href="#news">品牌动态</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact" class="nav-cta">咨询与体验</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">单片式高效养护 · 轻装上阵</span>
+        <h1>美欧特一片：让日常护理回归简单与稳定</h1>
+        <p class="lead">美欧特一片以单片为基本单位，把繁复的步骤压缩进一次完整的使用流程。温和配方、独立包装与清晰的使用节奏，让养护这件事不再依赖复杂的工具与记忆负担，出门带一片，居家用一片，状态始终如一。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#series">浏览产品系列</a>
+          <a class="btn btn-ghost" href="#usage">查看使用指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12项</b><span>出厂检验项目</span></div>
+          <div><b>0.4mm</b><span>独立包装厚度</span></div>
+          <div><b>4款</b><span>在售养护系列</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=900&q=70" alt="美欧特一片单片包装产品摆放在浅绿色台面上，体现便携养护的设计理念" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">品牌理念</span>
+        <h2>美欧特一片为什么坚持“一片”</h2>
+        <p>美欧特一片的出发点很朴素：把一件需要被认真对待的事，做成一件容易坚持的事。我们相信，真正有效的养护，不在于步骤有多复杂，而在于每天都在发生。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">简</div>
+          <h3>化繁为简的单片逻辑</h3>
+          <p>美欧特一片把每一次完整的使用流程收拢到单片之中，用户不必在多种容器、多道工序之间切换。美欧特一片希望降低决策成本，把注意力留给真正重要的体验本身。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">稳</div>
+          <h3>稳定一致的批次表现</h3>
+          <p>从原料入库到成品封口，美欧特一片设置了十二道出厂检验节点，记录每一批次的配方偏差与密封数据，让不同时间购买的同一系列产品，使用感受尽量接近。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">伴</div>
+          <h3>可以随身携带的陪伴感</h3>
+          <p>美欧特一片的独立包装经过厚度与防潮处理，塞进通勤包侧袋或行李箱夹层都不会占地方。一次出差、一场短途旅行，带上几片，护理节奏不会因为地点变化而中断。</p>
+        </article>
+      </div>
+      <div class="split" style="margin-top:2.6rem">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=900&q=70" alt="美欧特一片品牌选用的浅色天然质感原料与台面场景" loading="lazy" width="900" height="675">
+        </figure>
+        <div>
+          <h2 style="font-size:clamp(1.35rem,2.6vw,1.8rem)">从原料到成品，美欧特一片的四个坚持</h2>
+          <ul class="checklist">
+            <li>坚持标注每个批次的调配日期，方便用户掌握新鲜度与使用节奏。</li>
+            <li>坚持使用可回收独立包装，减少一次性材料的堆叠负担。</li>
+            <li>坚持在配方说明中写出主要成分的作用，不做模糊宣传。</li>
+            <li>坚持提供长期可查询的批次档案，让每一片都有迹可循。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERIES -->
+  <section id="series">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">产品系列</span>
+        <h2>美欧特一片在售系列与适配场景</h2>
+        <p>不同的生活节奏，需要不同侧重。美欧特一片目前提供四个方向的产品线，你可以按照使用场景与偏好筛选，也可以直接输入关键词快速查找。</p>
+      </div>
+
+      <div class="filter-bar" role="search" aria-label="产品筛选">
+        <label class="sr-only" for="searchInput">搜索美欧特一片产品系列</label>
+        <input id="searchInput" type="search" placeholder="搜索：舒缓、便携、焕亮、旅行…" autocomplete="off">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="舒缓" aria-pressed="false">舒缓</button>
+        <button class="chip" type="button" data-filter="便携" aria-pressed="false">便携</button>
+        <button class="chip" type="button" data-filter="焕亮" aria-pressed="false">焕亮</button>
+        <button class="chip" type="button" data-filter="旅行" aria-pressed="false">旅行</button>
+      </div>
+
+      <div class="grid-4" id="seriesGrid">
+        <article class="card p-card" data-tags="舒缓 便携 敏感">
+          <img class="p-img" src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=70" alt="美欧特一片舒缓养护单片包装产品图" loading="lazy" width="600" height="375">
+          <div class="tags"><span>舒缓</span><span>便携</span></div>
+          <h3>舒缓养护单片</h3>
+          <p>面向状态容易波动的人群，配方节奏偏温和，强调使用后的稳定感。适合换季、熬夜后或初次建立护理习惯时作为基础选择。</p>
+          <div class="p-meta">
+            <span style="font-size:.82rem;color:var(--brand)">规格：单片独立装</span>
+            <button class="like-btn" type="button" aria-pressed="false">♥ <span>128</span></button>
+          </div>
+        </article>
+
+        <article class="card p-card" data-tags="便携 旅行 通勤">
+          <img class="p-img" src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=600&q=70" alt="美欧特一片便携旅行组合装单片产品图" loading="lazy" width="600" height="375">
+          <div class="tags"><span>便携</span><span>旅行</span></div>
+          <h3>便携随行单片</h3>
+          <p>薄型独立包装，适合放进电脑包、随身口袋与行李箱夹层。美欧特一片希望你在任何地点都能维持相同的护理顺序，不因环境改变而打折。</p>
+          <div class="p-meta">
+            <span style="font-size:.82rem;color:var(--brand)">规格：10片旅行装</span>
+            <button class="like-btn" type="button" aria-pressed="false">♥ <span>214</span></button>
+          </div>
+        </article>
+
+        <article class="card p-card" data-tags="焕亮 舒缓 急救">
+          <img class="p-img" src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=600&q=70" alt="美欧特一片焕亮养护单片产品在自然光下的产品图" loading="lazy" width="600" height="375">
+          <div class="tags"><span>焕亮</span><span>舒缓</span></div>
+          <h3>焕亮养护单片</h3>
+          <p>以“状态回弹”为导向的设计，适合重要场合前的集中护理阶段。使用节奏建议按两到三天一次推进，循序渐进比一次堆叠更稳妥。</p>
+          <div class="p-meta">
+            <span style="font-size:.82rem;color:var(--brand)">规格：单片独立装</span>
+            <button class="like-btn" type="button" aria-pressed="false">♥ <span>176</span></button>
+          </div>
+        </article>
+
+        <article class="card p-card" data-tags="旅行 便携 家庭">
+          <img class="p-img" src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=600&q=70" alt="美欧特一片家庭分享装单片产品整齐排列的产品图" loading="lazy" width="600" height="375">
+          <div class="tags"><span>旅行</span><span>家庭</span></div>
+          <h3>家庭分享单片</h3>
+          <p>数量更充足的组合方式，适合家庭成员共同使用或长期储备。美欧特一片建议按使用频率分批放置，客厅与卧室各留一部分，随手可取。</p>
+          <div class="p-meta">
+            <span style="font-size:.82rem;color:var(--brand)">规格：30片家庭装</span>
+            <button class="like-btn" type="button" aria-pressed="false">♥ <span>94</span></button>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-hint hidden" id="emptyHint">没有找到匹配的美欧特一片系列，试试“舒缓”“便携”“焕亮”或“旅行”等关键词。</p>
+    </div>
+  </section>
+
+  <!-- USAGE -->
+  <section id="usage" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">使用指南</span>
+        <h2>美欧特一片的四步使用节奏</h2>
+        <p>使用门槛低，是美欧特一片被长期选择的原因之一。下面这套节奏适用于大多数系列，你可以结合自身情况做微调，不必追求固定的时间点，规律比精准更重要。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>清洁打底</h3>
+          <p>在使用美欧特一片前，先让基础状态保持干净清爽。手部清洁后取出单片，减少中途污染，体验会更接近设计时的状态。</p>
+        </article>
+        <article class="step">
+          <h3>单片展开</h3>
+          <p>沿包装缺口撕开，完整取出美欧特一片。展开时保持平稳，避免拉扯造成配方分布不均，影响后续的均匀覆盖。</p>
+        </article>
+        <article class="step">
+          <h3>贴合并停留</h3>
+          <p>按说明时间停留，过程中减少频繁移动。美欧特一片强调“停留”的价值，给配方留出发挥空间，比缩短时间更有效。</p>
+        </article>
+        <article class="step">
+          <h3>收尾与储存</h3>
+          <p>完成后按常规护理收尾，剩余未开封的美欧特一片置于阴凉干燥处，远离高温与阳光直射，开封单片建议尽快使用。</p>
+        </article>
+      </div>
+      <div class="grid-2" style="margin-top:2.2rem">
+        <figure style="margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)">
+          <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=900&q=70" alt="美欧特一片使用指南中的准备工作与手部清洁场景" loading="lazy" width="900" height="600">
+        </figure>
+        <div class="card" style="justify-content:center">
+          <h3>给首次使用者的三点提醒</h3>
+          <p>第一，从低频开始，让身体有适应的过程，再逐步找到适合自己的节奏；第二，每次只调整一个变量，不要同时更换系列与频率；第三，记录使用日期与感受，长时间积累下来，你会发现美欧特一片更适合自己的搭配方式。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">养护解析</span>
+        <h2>如何理解美欧特一片的配方与表现</h2>
+        <p>一片的体验，来自配方、包装与使用节奏三件事的共同作用。理解这一点，比记住单一成分更重要。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>配方温和度</h3>
+          <p>美欧特一片以温和为先，减少不必要的添加，让不同使用习惯的人都更容易接受。对于容易对香味或刺激比较敏感的人群，这种克制往往比“强效”更有意义。</p>
+        </article>
+        <article class="card">
+          <h3>包裹与防潮</h3>
+          <p>独立包装不只是为了携带方便，更承担了隔绝空气与水汽的作用。美欧特一片对包装封边做了加宽处理，让单片在长途运输后仍能保持较好的初始状态。</p>
+        </article>
+        <article class="card">
+          <h3>使用节奏</h3>
+          <p>美欧特一片建议以规律使用替代临时补救。稳定的频率有利于形成习惯，也让每一次体验都有可比较的参照，便于后续调整系列与用量。</p>
+        </article>
+      </div>
+      <div class="grid-3" style="margin-top:1.2rem">
+        <article class="card">
+          <h3>与日常护理的衔接</h3>
+          <p>美欧特一片可以自然地嵌入清洁、保湿、防护这一顺序中，不需要额外的特殊工具。它的作用是补足节奏中的稳定环节，而不是制造新的负担。</p>
+        </article>
+        <article class="card">
+          <h3>不同季节的调整</h3>
+          <p>干燥季节可适当增加保湿衔接，湿热季节更应注重停留时间与使用后的清爽收尾。美欧特一片的系列划分，正是为这些变化预留了选择空间。</p>
+        </article>
+        <article class="card">
+          <h3>长期使用的价值</h3>
+          <p>比起短期的集中投入，美欧特一片更看重长期一致性带来的变化。当护理不再是一次性冲刺而是日常安排，体验的差别会随着时间逐渐显现。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">品牌动态</span>
+        <h2>美欧特一片近期资讯</h2>
+        <p>记录美欧特一片在产品迭代、包装优化与线下体验上的进展，帮助你了解品牌正在发生的变化。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1585238342024-78d387f4a707?auto=format&fit=crop&w=600&q=70" alt="美欧特一片冬季舒缓系列产品发布现场陈列图" loading="lazy" width="600" height="375">
+          <div class="n-body">
+            <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+            <h3>美欧特一片舒缓养护系列完成年度配方微调</h3>
+            <p>本次微调主要针对季节变化带来的使用感受差异，保留原有温和取向的同时，优化了展开与贴合过程的手感表现。新版已陆续覆盖各渠道在售批次。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=600&q=70" alt="美欧特一片独立包装材料升级示意场景图" loading="lazy" width="600" height="375">
+          <div class="n-body">
+            <time datetime="2026-10-09">2026 年 10 月 9 日</time>
+            <h3>独立包装材料升级，美欧特一片进一步减薄与减量</h3>
+            <p>在不降低防潮性能的前提下，美欧特一片完成了包装厚度与材料用量的再优化。新包装更易撕开，也更便于收纳在随身小包中。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=600&q=70" alt="美欧特一片线下体验活动中的咨询与试用场景" loading="lazy" width="600" height="375">
+          <div class="n-body">
+            <time datetime="2026-08-27">2026 年 8 月 27 日</time>
+            <h3>美欧特一片线下体验空间新增使用节奏咨询</h3>
+            <p>体验空间将提供一对一的节奏建议，围绕使用频率、系列搭配与储存方式展开，帮助首次接触单片式养护的用户更快建立自己的方案。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ + COMMENT -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2>关于美欧特一片的问答与用户反馈</h2>
+        <p>我们把用户最常提出的问题整理在这里，也欢迎你在下方展开已有评论，看看其他人如何使用美欧特一片。</p>
+      </div>
+      <div class="grid-2" style="align-items:start">
+        <div class="faq">
+          <details open>
+            <summary>美欧特一片适合哪些人群使用？</summary>
+            <div class="ans">适合希望简化日常护理步骤、经常出差或短途旅行、对香味与刺激较敏感的人群，以及初次尝试单片式养护方案的用户。美欧特一片以温和与稳定为优先，不追求强烈的即时感受。</div>
+          </details>
+          <details>
+            <summary>美欧特一片一片可以使用多久？</summary>
+            <div class="ans">单片对应一次完整的护理流程。高频使用者可按日使用，节奏较慢时可按需调整频率。美欧特一片建议从固定频率起步，逐步观察自身状态再作调整。</div>
+          </details>
+          <details>
+            <summary>美欧特一片的储存有什么要求？</summary>
+            <div class="ans">请置于阴凉干燥处，避免阳光直射与高温环境。未开封产品可整盒存放，开封后请尽快使用完毕，以维持配方的稳定性与使用体验。</div>
+          </details>
+          <details>
+            <summary>如何区分美欧特一片的四个系列？</summary>
+            <div class="ans">舒缓方向侧重温和与稳定，便携方向侧重包装与随身场景，焕亮方向侧重场合前的集中护理，家庭方向侧重数量与储备。美欧特一片建议按主要使用场景选择，而非一次尝试全部。</div>
+          </details>
+        </div>
+
+        <div class="comment-box">
+          <div class="comment-toggle">
+            <h3 style="margin:0;font-size:1.05rem">用户点评（<span id="commentCount">3</span>）</h3>
+            <button class="btn btn-sm btn-ghost" id="commentToggle" aria-expanded="false" aria-controls="commentList">展开评论</button>
+          </div>
+          <ul class="comment-list hidden" id="commentList">
+            <li><b>林小姐</b><span>2026-11-20</span>出差带了几片美欧特一片，酒店里的护理流程终于不用重新适应，这一点很实用。</li>
+            <li><b>周先生</b><span>2026-11-06</span>之前总觉得步骤越多越安心，用美欧特一片之后发现节奏稳定更重要，已经换成长期固定的使用方式。</li>
+            <li><b>陈女士</b><span>2026-10-22</span>包装很好撕，也没有多余的香精味，美欧特一片放在通勤包里完全不占地方。</li>
+          </ul>
+          <div style="margin-top:1.2rem;display:flex;gap:.6rem;flex-wrap:wrap">
+            <button class="btn btn-sm" id="copyLink">复制页面链接</button>
+            <button class="btn btn-sm btn-ghost" id="favPage" aria-pressed="false">☆ 收藏本页</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">咨询与体验</span>
+        <h2>进一步了解美欧特一片</h2>
+        <p>无论你想确认系列差异，还是希望获得一份适合自己节奏的美欧特一片使用建议，都可以通过下面的方式与我们联系。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">讯</div>
+          <h3>在线咨询</h3>
+          <p>工作日 09:00–18:00 提供在线答疑，围绕美欧特一片的系列选择、使用频率与储存方式给出具体建议。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">验</div>
+          <h3>体验预约</h3>
+          <p>线下体验空间支持提前预约，可现场感受美欧特一片的包装与展开过程，并获得一对一的节奏建议。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">答</div>
+          <h3>反馈通道</h3>
+          <p>使用过程中遇到的问题都可以通过反馈通道提交，美欧特一片会在批次档案中记录并用于后续配方与包装的优化。</p>
+        </article>
+      </div>
+      <div style="margin-top:1.8rem;display:flex;gap:.8rem;flex-wrap:wrap">
+        <button class="btn" id="shareBtn">分享美欧特一片品牌页</button>
+        <button class="btn btn-ghost" id="submitBtn">提交使用建议</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>美欧特一片</h3>
+        <p style="font-size:.9rem;color:#a8c9c5;margin-bottom:1rem">单片式高效养护品牌，专注温和配方、便携包装与稳定节奏，让日常护理更容易被坚持。美欧特一片希望成为你护理计划中最省心的那一环。</p>
+        <p style="font-size:.85rem;color:#8fb2ae">服务时间：周一至周六 09:00–18:00</p>
+      </div>
+      <div>
+        <h3>产品系列</h3>
+        <ul>
+          <li><a href="#series">舒缓养护单片</a></li>
+          <li><a href="#series">便携随行单片</a></li>
+          <li><a href="#series">焕亮养护单片</a></li>
+          <li><a href="#series">家庭分享单片</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解品牌</h3>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#usage">使用指南</a></li>
+          <li><a href="#guide">养护解析</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快速前往</h3>
+        <ul>
+          <li><a href="#news">美欧特一片品牌动态</a></li>
+          <li><a href="#contact">咨询与体验</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 美欧特一片 官方品牌页</span>
+      <span>本站内容用于品牌介绍与使用说明，实际使用请以产品包装说明为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var menuBtn=document.getElementById('menuBtn');
+  var nav=document.getElementById('mainNav');
+  menuBtn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+    menuBtn.textContent=open?'✕':'☰';
+    menuBtn.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=860){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent='☰';
+      menuBtn.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 产品筛选
+  var input=document.getElementById('searchInput');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#seriesGrid .p-card'));
+  var emptyHint=document.getElementById('emptyHint');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=(input.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tags=(card.getAttribute('data-tags')||'')+' '+card.textContent;
+      var matchTag=activeFilter==='all'||(card.getAttribute('data-tags')||'').indexOf(activeFilter)>-1;
+      var matchQ=!q||tags.toLowerCase().indexOf(q)>-1;
+      var show=matchTag&&matchQ;
+      card.classList.toggle('hidden',!show);
+      if(show)visible++;
+    });
+    emptyHint.classList.toggle('hidden',visible>0);
+  }
+  input.addEventListener('input',applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('span');
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      var cur=parseInt(num.textContent,10)||0;
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        num.textContent=cur-1;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        num.textContent=cur+1;
+        showToast('已为这款美欧特一片产品点赞');
+      }
+    });
+  });
+
+  // 评论展开
+  var commentToggle=document.getElementById('commentToggle');
+  var commentList=document.getElementById('commentList');
+  commentToggle.addEventListener('click',function(){
+    var open=commentList.classList.toggle('hidden')===false;
+    commentToggle.setAttribute('aria-expanded',open?'true':'false');
+    commentToggle.textContent=open?'收起评论':'展开评论';
+  });
+
+  // 收藏本页
+  var favPage=document.getElementById('favPage');
+  favPage.addEventListener('click',function(){
+    var pressed=favPage.getAttribute('aria-pressed')==='true';
+    favPage.setAttribute('aria-pressed',pressed?'false':'true');
+    favPage.textContent=pressed?'☆ 收藏本页':'★ 已收藏本页';
+    showToast(pressed?'已取消收藏本页':'已收藏美欧特一片品牌页');
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，可分享给朋友');
+      },function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.share){
+      navigator.share({title:'美欧特一片 官方品牌页',url:url}).catch(function(){});
+    }else{
+      showToast('分享美欧特一片：请复制链接或截图发送给好友');
+    }
+  });
+
+  // 提交建议
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    showToast('建议已记录，感谢你对美欧特一片的关注');
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>500);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
